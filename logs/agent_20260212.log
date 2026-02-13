@@ -1,0 +1,15 @@
+2026-02-12 22:54:32,018 factory.py[line:50] INFO - 初始化聊天模型：provider=siliconflow, Model=Qwen/Qwen3-8B
+2026-02-12 22:54:32,400 factory.py[line:107] INFO - 初始化嵌入模型: Provider=siliconflow, Model=BAAI/bge-m3
+2026-02-12 22:54:33,979 vector_store.py[line:55] INFO - 正在构建 BM25 索引...
+2026-02-12 22:54:37,433 vector_store.py[line:69] INFO - BM25 索引构建完成，共 6264 条文档
+2026-02-12 22:54:37,445 vector_store.py[line:109] INFO - 正在重排序 17 条文档...
+2026-02-12 22:56:08,655 factory.py[line:50] INFO - 初始化聊天模型：provider=siliconflow, Model=Qwen/Qwen3-8B
+2026-02-12 22:56:08,975 factory.py[line:107] INFO - 初始化嵌入模型: Provider=siliconflow, Model=BAAI/bge-m3
+2026-02-12 22:56:09,319 vector_store.py[line:184] INFO - [加载知识库]E:\Code_Personal\Learning\python\subject\data/raw\sheet1.csv内容已经存在知识库内，跳过
+2026-02-12 23:15:51,305 factory.py[line:50] INFO - 初始化聊天模型：provider=siliconflow, Model=Qwen/Qwen3-8B
+2026-02-12 23:15:51,573 factory.py[line:107] INFO - 初始化嵌入模型: Provider=siliconflow, Model=BAAI/bge-m3
+2026-02-12 23:15:55,626 vector_store.py[line:210] INFO - [加载知识库]E:\Code_Personal\Learning\python\subject\data/raw\sheet1.csv已添加 500/1701 条记录
+2026-02-12 23:15:58,069 vector_store.py[line:210] INFO - [加载知识库]E:\Code_Personal\Learning\python\subject\data/raw\sheet1.csv已添加 1000/1701 条记录
+2026-02-12 23:16:00,362 vector_store.py[line:210] INFO - [加载知识库]E:\Code_Personal\Learning\python\subject\data/raw\sheet1.csv已添加 1500/1701 条记录
+2026-02-12 23:16:01,470 vector_store.py[line:210] INFO - [加载知识库]E:\Code_Personal\Learning\python\subject\data/raw\sheet1.csv已添加 2000/1701 条记录
+2026-02-12 23:16:01,470 vector_store.py[line:213] INFO - [加载知识库]E:\Code_Personal\Learning\python\subject\data/raw\sheet1.csv内容加载成功，总计 1701 条记录

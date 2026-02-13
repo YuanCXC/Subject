@@ -1,0 +1,20 @@
+# 数据库连接
+collection_name: "medical_device_classification"
+persist_directory: "data/chroma_db"
+
+# 向量配置
+chunk_size: 800
+chunk_overlap: 100
+separators: ["\n\n", "\n", "。", "！", "？", " ", ""]
+k: 10
+
+# 混合检索配置
+enable_hybrid_search: true
+bm25_k: 8
+bm25_weight: 0.5
+vector_weight: 0.5
+
+# 数据源配置
+md5_hex_store: "data/chroma_db_md5.txt"
+data_path: "data/raw"
+allow_knowledge_file_type: [".txt", ".pdf", ".csv", ".md"]

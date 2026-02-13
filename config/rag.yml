@@ -1,0 +1,23 @@
+# 聊天模型配置
+chat_model:
+  # provider支持: tongyi, openai, ollama, zhipu, siliconflow
+  provider: "siliconflow"
+  model_name: "Qwen/Qwen3-8B" # 示例：硅基流动上的模型名称
+  temperature: 0.1
+  # openai_base_url: "https://api.siliconflow.cn/v1" # 如果使用siliconflow provider，默认就是这个地址，可不填
+
+# 嵌入模型配置
+embedding_model:
+  # provider支持: tongyi, openai, ollama, huggingface, siliconflow
+  provider: "siliconflow"
+  model_name: "BAAI/bge-m3" # 示例：硅基流动支持的embedding模型
+
+
+# 重排序模型配置
+rerank_model:
+  # provider支持: siliconflow, huggingface
+  provider: "siliconflow"
+  model_name: "BAAI/bge-reranker-v2-m3"
+  base_url: "https://api.siliconflow.cn/v1/rerank"
+  top_n: 5
+  score_threshold: 0.3

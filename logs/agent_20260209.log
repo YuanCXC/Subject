@@ -1,0 +1,2 @@
+2026-02-09 15:23:58,109 factory.py[line:50] INFO - 初始化聊天模型：provider=siliconflow, Model=Qwen/Qwen3-8B
+2026-02-09 15:23:58,419 factory.py[line:107] INFO - 初始化嵌入模型: Provider=siliconflow, Model=BAAI/bge-m3

@@ -1,0 +1,16 @@
+2026-02-11 09:21:16,013 factory.py[line:50] INFO - 初始化聊天模型：provider=siliconflow, Model=Qwen/Qwen3-8B
+2026-02-11 09:21:16,395 factory.py[line:107] INFO - 初始化嵌入模型: Provider=siliconflow, Model=BAAI/bge-m3
+2026-02-11 09:21:20,150 vector_store.py[line:131] INFO - [加载知识库]E:\Code_Personal\Learning\python\subject\data/raw\sheet1.csv已添加 500/6264 条记录
+2026-02-11 09:21:22,179 vector_store.py[line:131] INFO - [加载知识库]E:\Code_Personal\Learning\python\subject\data/raw\sheet1.csv已添加 1000/6264 条记录
+2026-02-11 09:21:24,193 vector_store.py[line:131] INFO - [加载知识库]E:\Code_Personal\Learning\python\subject\data/raw\sheet1.csv已添加 1500/6264 条记录
+2026-02-11 09:21:26,287 vector_store.py[line:131] INFO - [加载知识库]E:\Code_Personal\Learning\python\subject\data/raw\sheet1.csv已添加 2000/6264 条记录
+2026-02-11 09:21:28,430 vector_store.py[line:131] INFO - [加载知识库]E:\Code_Personal\Learning\python\subject\data/raw\sheet1.csv已添加 2500/6264 条记录
+2026-02-11 09:21:30,728 vector_store.py[line:131] INFO - [加载知识库]E:\Code_Personal\Learning\python\subject\data/raw\sheet1.csv已添加 3000/6264 条记录
+2026-02-11 09:21:32,937 vector_store.py[line:131] INFO - [加载知识库]E:\Code_Personal\Learning\python\subject\data/raw\sheet1.csv已添加 3500/6264 条记录
+2026-02-11 09:21:35,348 vector_store.py[line:131] INFO - [加载知识库]E:\Code_Personal\Learning\python\subject\data/raw\sheet1.csv已添加 4000/6264 条记录
+2026-02-11 09:21:37,423 vector_store.py[line:131] INFO - [加载知识库]E:\Code_Personal\Learning\python\subject\data/raw\sheet1.csv已添加 4500/6264 条记录
+2026-02-11 09:21:39,418 vector_store.py[line:131] INFO - [加载知识库]E:\Code_Personal\Learning\python\subject\data/raw\sheet1.csv已添加 5000/6264 条记录
+2026-02-11 09:21:42,031 vector_store.py[line:131] INFO - [加载知识库]E:\Code_Personal\Learning\python\subject\data/raw\sheet1.csv已添加 5500/6264 条记录
+2026-02-11 09:21:44,256 vector_store.py[line:131] INFO - [加载知识库]E:\Code_Personal\Learning\python\subject\data/raw\sheet1.csv已添加 6000/6264 条记录
+2026-02-11 09:21:45,637 vector_store.py[line:131] INFO - [加载知识库]E:\Code_Personal\Learning\python\subject\data/raw\sheet1.csv已添加 6500/6264 条记录
+2026-02-11 09:21:45,637 vector_store.py[line:134] INFO - [加载知识库]E:\Code_Personal\Learning\python\subject\data/raw\sheet1.csv内容加载成功，总计 6264 条记录

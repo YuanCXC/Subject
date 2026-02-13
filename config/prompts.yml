@@ -1,0 +1,19 @@
+# 提示词模板索引配置
+
+# 主提示词
+main_prompt_path: prompts/main_prompt.txt
+
+# RAG总结提示词
+rag_summarize_prompt_path: prompts/rag_summarize.txt
+
+# RAG分类判断提示词
+rag_classification_prompt_path: prompts/rag_classification_prompt.txt
+
+# 报告生成提示词
+report_prompt_path: prompts/report_prompt.txt
+
+# 分级判断智能体提示词
+classification_prompt_path: prompts/classification_prompt.txt
+
+# 合规性检查智能体提示词
+compliance_prompt_path: prompts/compliance_prompt.txt
